@@ -133,3 +133,20 @@ When we first began this assignment, we were interested in whether AI could inte
 What surprised us the most was how this assignment made us question our own interpretation of the images rather than solely questioning the capabilities of AI. We realized that our own categorization was not necessarily objective either.
 
 While AI can help us discover visual similarities that we may have previously overlooked, our cultural knowledge remains a crucial part of understanding the meaning behind these images.
+
+## References
+
+
+- Impett, L., & Offert, F. (2023). [There Is a Digital Art History](https://arxiv.org/abs/2308.07464).
+
+
+- Arnold, T., & Tilton, L. (2019). [Distant Viewing: Analyzing Large Visual Corpora](https://doi.org/10.1093/dsh/fqz013).
+
+
+- [Orange Data Mining](https://orangedatamining.com/)
+
+
+- [Pinterest](https://www.pinterest.com/) – Falcon image collection.
+
+
+- [Google Images](https://images.google.com/) – Falcon image collection.
