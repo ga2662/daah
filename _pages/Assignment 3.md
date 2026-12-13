@@ -133,5 +133,3 @@ When we first began this assignment, we were interested in whether AI could inte
 What surprised us the most was how this assignment made us question our own interpretation of the images rather than solely questioning the capabilities of AI. We realized that our own categorization was not necessarily objective either.
 
 While AI can help us discover visual similarities that we may have previously overlooked, our cultural knowledge remains a crucial part of understanding the meaning behind these images.
-
-## References
