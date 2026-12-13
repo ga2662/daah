@@ -6,8 +6,6 @@ author_profile: false
 
 # Reflection on Digital Literacy
 
-# Reflection on Digital Literacy
-
 As a 19 year old university freshman majoring in Interactive Media, I have grown up surrounded by technology for most of my life. Before starting university, I used to think that being digitally literate simply meant knowing how to use technology effectively. I was already familiar with social media, creating digital content, searching for information online, and learning about different platforms. However, now that I have reached the end of my first semester, I have realized that digital literacy involves much more than being comfortable with technology. It also involves understanding how digital systems work, questioning the information they produce, and recognizing how technology influences the way we interpret the world.
 
 When I first completed my Digital Literacy Narrative, I used three different AI models, ChatGPT, Claude, and Gemini, to generate reflections from the perspective of an Interactive Media student. Although their responses discussed similar ideas, I noticed that some of the experiences they described were not actually mine. For example, Claude mentioned using Adobe Premiere and Python, while Gemini assumed I had experience with SQL. I found it interesting how confidently the models described these experiences without knowing whether they were accurate. Looking back, I realize that this was already an example of why critical digital literacy is important.
