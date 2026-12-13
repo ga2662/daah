@@ -1,14 +1,18 @@
 ---
-permalink: /assignment3/
 title: "Assignment 3: Visual AI and Culture"
+permalink: /assignment3/
 author_profile: false
 ---
 
-# Falcons Through the Lens of Visual AI
-
 Aljazei Alkaabi & Ghaliah
 
-**Research question:** How does artificial intelligence interpret images of falcons, and how does its understanding of these images differ from our own cultural and visual understanding?
+Topic: Falcons Through the Lens of Visual AI
+
+Due date: December 14, 2026, at 11:59 PM
+
+Word count: 1,500-2,000 words
+
+Research question: How does artificial intelligence interpret images of falcons, and how does its understanding of these images differ from our own cultural and visual understanding?
 
 ## 1. Introduction
 
@@ -22,17 +26,15 @@ Through this assignment, we hope to discover how AI categorizes images of falcon
 
 To build our image corpus, we divided our topic into six categories: wings, perch, people, hunting, flying, and blindfold. We chose these categories because we wanted to include both the physical characteristics of falcons and their relationship with humans and falconry practices. We collected images using search terms such as “falcon with spread wings,” “Emirati falconry,” “falcon hunting,” “falcon on a perch,” “falcon in flight,” and “falcon wearing a hood.”
 
-We collected our images from Pinterest and Google Search, ending up with a total of 151 images. Throughout the collection process, we tried to maintain a relatively equal number of images in each category while avoiding duplicates, low-quality images, and images containing identifiable faces.
+We collected our images from pinterest and google search, ending up with a total of at least150 images. Throughout the collection process, we tried to maintain a relatively equal number of images in each category while avoiding duplicates, low-quality images, and images containing identifiable faces.
 
 One potential difficulty was that some categories overlapped. For example, an image of a falcon hunting could also belong to the flying or wings category. This made us think about how our own decisions when organizing the corpus might influence the results.
 
 Falconry is also a culturally specific topic that might be challenging for general-purpose AI models. While we understand the purpose of a falcon's hood or the significance of a falcon resting on someone's arm, AI might focus more on the visual features rather than their cultural meaning. This distinction is something we wanted to explore through our analysis.
 
-![Corpus overview]({{ site.baseurl }}/assets/images/corpusb.png)
+![]({{ site.baseurl }}/assets/images/corpusb.png)
 
-*Figure 1. Corpus overview.*
-
-## 3. Part Two: Clustering - Orange Data Mining
+## 3. Part Two: Clustering - Orange Data Mining 
 
 ### InceptionV3 Analysis
 
@@ -44,9 +46,7 @@ Another interesting observation was that our original categories of flying, hunt
 
 Overall, although some of the groupings matched our expectations, the results made us question whether the model was recognizing falconry as a cultural practice or simply identifying recurring visual patterns.
 
-![InceptionV3 clustering results]({{ site.baseurl }}/assets/images/annotated.png)
-
-*Figure 2. InceptionV3 clustering results.*
+![]({{ site.baseurl }}/assets/images/annotated.png)
 
 ### SqueezeNet Analysis
 
@@ -56,33 +56,25 @@ Although both models recognized similarities between falcons in motion, SqueezeN
 
 What we found interesting was how changing the model without changing any of the images could produce such different results. This made us realize that the way images can be organized is not necessarily objective but depends on the features that each model identifies as important.
 
-![SqueezeNet clustering results]({{ site.baseurl }}/assets/images/squeezenetcb.png)
-
-*Figure 3. SqueezeNet clustering results.*
+![]({{ site.baseurl }}/assets/images/squeezenetcb.png)
 
 ### Hierarchical Clustering
 
-![Hierarchical clustering]({{ site.baseurl }}/assets/images/hierarchal.png)
+![]({{ site.baseurl }}/assets/images/hierarchal.png)
 
-*Figure 4. Hierarchical clustering.*
-
-**Cluster 1 – Human Interaction and Falconry**
+#### Cluster 1 – Human Interaction and Falconry
 
 The first cluster consisted of 12 images, most of which showed people interacting with falcons. We noticed that many of the falcons had their wings spread while being held, released, or trained by people. Another noticeable similarity was the outdoor setting, particularly desert landscapes and open skies. This cluster made sense to us because most of the images represented the active practice of falconry. However, one image stood out because it showed a falcon sitting alone on a perch without any visible human interaction. We thought that the model might have grouped this image with the others because of its similar background, colors, or overall composition.
 
-![Cluster 1: Human interaction and falconry]({{ site.baseurl }}/assets/images/cluster1.png)
+![]({{ site.baseurl }}/assets/images/cluster1.png)
 
-*Figure 5. Cluster 1: Human interaction and falconry.*
-
-**Cluster 2 – Confusing Cluster**
+#### Cluster 2 – Confusing Cluster
 
 The second cluster consisted of 17 images and was more confusing to us because it combined several of our original categories, including people, perch, wings, and blindfold. Some images showed falcons wearing hoods, while others showed them resting on perches or being held by people. The backgrounds also varied considerably, ranging from deserts to gardens and indoor environments. At first, we struggled to identify one specific feature that connected all these images. However, after looking more closely, we realized that most of the falcons were stationary or physically supported by a person or a perch. The model might have focused on their body shapes, feather patterns, or positioning rather than the specific activities represented.
 
-![Cluster 2: Stationary and supported falcons]({{ site.baseurl }}/assets/images/cluster2.png)
+![]({{ site.baseurl }}/assets/images/cluster2.png)
 
-*Figure 6. Cluster 2: Stationary and supported falcons.*
-
-**Comparison Between the Two Clusters**
+#### Comparison Between the Two Clusters
 
 When comparing the two clusters, we noticed that the main difference was movement. The first cluster mainly showed falcons in action, particularly with their wings spread, while the second cluster contained more stationary falcons. Although both clusters included human interaction, the model appeared to distinguish between different physical positions and activities rather than simply identifying the presence of people.
 
@@ -96,43 +88,35 @@ We experienced something similar when looking at our second cluster, where falco
 
 Another interesting point was that changing from InceptionV3 to SqueezeNet produced different arrangements despite using the same 151 images. This connects to the authors' broader argument that studying images through AI also involves studying the model itself. We were not only discovering patterns within our falcon corpus but also exploring what each model considers visually significant and how that differs from our own understanding of falconry.
 
-## 4. Part Three: Classification and Confusion Matrix
+## Classification and Confusion Matrix:
 
 For this part of the assignment, we imported our categorized corpus of 151 images into orange data mining. Unlike the previous experiment, where the images were grouped without our original labels, we provided the classifier with the six categories that we had created. We used logistic regression with 10 fold cross validation to evaluate and see the classification results using both InceptionV3 and SqueezeNet.
 
-### InceptionV3 Analysis
+### InceptionV3 Analysis:
 
 Using InceptionV3, we received an accuracy of 70.2%, with 106 images correctly classified and 45 incorrectly classified. What we found interesting was that blindfold was the easiest category to recognize, with 23 out of 25 images correctly classified. This could be because of the quite distinctive appearance of the falconry hood. On the other hand, wings was the hardest category to recognize, with only 12 out of 25 images correctly classified.
 
-![InceptionV3 confusion matrix]({{ site.baseurl }}/assets/images/inceptionv3.png)
+![]({{ site.baseurl }}/assets/images/inceptionv3.png)
 
-*Figure 7. InceptionV3 confusion matrix.*
-
-### SqueezeNet Analysis
+### SqueezeNet Analysis:
 
 After switching to SqueezeNet, the accuracy increased slightly to 72.2%, with 109 images correctly classified and 42 incorrectly classified. We noticed that SqueezeNet was better at recognizing images of people and flying falcons, whereas InceptionV3 performed better in recognizing hunting and blindfold images. Interestingly, wings remained the hardest category for both models.
 
-![SqueezeNet confusion matrix]({{ site.baseurl }}/assets/images/squeezenet.png)
+![]({{ site.baseurl }}/assets/images/squeezenet.png)
 
-*Figure 8. SqueezeNet confusion matrix.*
-
-### Misclassified Images
+### Misclassified Images:
 
 One of the misclassifications that stood out to us was that both models classified five images from the flying category as wings. When examining the images misclassified using InceptionV3, we noticed that the wings and feather patterns were particularly visible. Although we had categorized these images based on the action of flying, we could also understand why they were classified as wings.
 
-![Five flying images classified as wings using InceptionV3]({{ site.baseurl }}/assets/images/miss.png)
-
-*Figure 9. Five flying images classified as wings using InceptionV3.*
+![]({{ site.baseurl }}/assets/images/miss.png)
 
 Another interesting observation was that three images from the people category were classified as perch using InceptionV3. From our perspective, the interaction between the person and the falcon was what stood out. However, the model may have focused more on the position of the falcon, as it was either resting on a perch or being held on a falconry glove.
 
-![Three people images classified as perch using InceptionV3]({{ site.baseurl }}/assets/images/miss2.png)
-
-*Figure 10. Three people images classified as perch using InceptionV3.*
+![]({{ site.baseurl }}/assets/images/miss2.png)
 
 This made us realize that some of the misclassifications could also be a result of how we had originally organized our corpus. Although we assigned each image to one category, many of them shared characteristics with other categories. This was also something we noticed during our clustering experiment, particularly with images of falcons flying, hunting, and spreading their wings.
 
-## 5. Critical Discussion
+## Critical Discussion:
 
 Something that became increasingly apparent throughout this assignment was how much our cultural background influences the way we interpret images. Growing up in the UAE, we have become familiar with falconry and the meaning behind its different practices. What we might recognize as a falcon being trained or released could simply be interpreted by an AI as a falcon with extended wings. Although we are looking at the same image, what we consider important within that image may differ.
 
@@ -142,7 +126,7 @@ Another aspect that we found interesting relates to Impett and Offert's discussi
 
 If we were to train our own AI model, we would want to incorporate more culturally specific knowledge of falconry, including traditional equipment and the different purposes behind certain activities. We would also want images to belong to multiple categories rather than being limited to one. For example, instead of having to distinguish between wings and flying, the model could recognize both within the same image. We feel that this would better reflect how we naturally interpret images.
 
-## 6. Conclusion
+## Conclusion:
 
 When we first began this assignment, we were interested in whether AI could interpret images of falcons in a similar way to us. Through clustering, we noticed that physical characteristics such as posture and movement appeared to influence how our images were grouped. Through classification, we discovered that even when provided with our own categories, both models struggled to distinguish between certain images, although SqueezeNet performed slightly better overall.
 
@@ -150,6 +134,4 @@ What surprised us the most was how this assignment made us question our own inte
 
 While AI can help us discover visual similarities that we may have previously overlooked, our cultural knowledge remains a crucial part of understanding the meaning behind these images.
 
-## 7. References and Dataset
-
-<!-- Add reading references, image sources, Orange Data Mining and dataset link here. -->
+## References
